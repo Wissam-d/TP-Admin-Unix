@@ -17,4 +17,7 @@ Ce dépôt contient les comptes rendus des TP du cours d'Administration Unix sou
    Gestion des paquetages avec rpm et dnf/yum, vérification de signatures, résolution de dépendances, gestion des dépôts et création d'un dépôt de logiciels local.
 
 5. **TP 5 : Intégration dans les réseaux sous Linux**  
-   Gestion des interfaces réseau avec `ip`, configuration avec `nmcli` et `nmtui` (IP statique/DHCP, profils multiples), exploration des fichiers de configuration (`resolv.conf`, `system-connections`, `hostname`, `hosts`).
+   Gestion des interfaces réseau avec `ip`, configuration avec `nmcli` et `nmtui`, exploration des fichiers de configuration réseau.
+
+6. **TP 6 : Gestion des utilisateurs et groupes**  
+   Création et configuration de comptes utilisateurs et groupes, gestion des droits d'accès et des permissions.
