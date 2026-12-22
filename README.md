@@ -21,3 +21,6 @@ Ce dépôt contient les comptes rendus des TP du cours d'Administration Unix sou
 
 6. **TP 6 : Gestion des utilisateurs et groupes**  
    Création et configuration de comptes utilisateurs et groupes, gestion des droits d'accès et des permissions.
+
+7. **TP 7 : Gestion des disques, swap et quotas**  
+   Partitionnement MBR avec `fdisk`, systèmes de fichiers ext4/XFS, montage via `/etc/fstab` et UUID, swap (partition et fichier) et quotas XFS avec `xfs_quota`.
